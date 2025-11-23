@@ -2,12 +2,15 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import FirstScreen from "@/components/FirstScreen";
-import QuestionScreen from "@/components/QuestionScreen";
-import BalloonsScreen from "@/components/BalloonsScreen";
-import PhotoScreen from "@/components/PhotoScreen";
-import FinalScreen from "@/components/FinalScreen";
-import CuteLoader from "@/components/CuteLoader";
+import './globals.css';
+
+import FirstScreen from './FirstScreen';
+import QuestionScreen from './QuestionScreen';
+import BalloonsScreen from './BalloonsScreen';
+import FinalScreen from './FinalScreen';
+import PhotoScreen from './PhotoScreen';
+import CuteLoader from './CuteLoader';
+
 
 export default function ProposalSite() {
   const [currentScreen, setCurrentScreen] = useState("loader");
